@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T11:00:00Z",
+ "updated": "2026-11-30T11:00:00Z",
  "prices": {
   "items": [
    {
@@ -201,10 +201,22 @@
     "price": 11664
    },
    {
+    "code": "COICAB260635",
+    "color": "BK",
+    "part": "도어L",
+    "price": 5265
+   },
+   {
     "code": "COICAC260525",
     "color": "WW",
     "part": "고정선반",
     "price": 3305
+   },
+   {
+    "code": "COICAC261415",
+    "color": "BK",
+    "part": "위판",
+    "price": 5332
    },
    {
     "code": "COICBB260034",
@@ -277,6 +289,12 @@
     "color": "WW",
     "part": "앞가림판",
     "price": 5708
+   },
+   {
+    "code": "DBS1062L",
+    "color": "WW",
+    "part": "키도어L",
+    "price": 3063
    },
    {
     "code": "DCS4022AR",
@@ -723,6 +741,12 @@
     "price": 3211
    },
    {
+    "code": "DSPBAY0302A",
+    "color": "FK",
+    "part": "측판L",
+    "price": 2375
+   },
+   {
     "code": "FAC1082ULN",
     "color": "WW",
     "part": "우측판",
@@ -835,6 +859,18 @@
     "color": "SP",
     "part": "윗판",
     "price": 4143
+   },
+   {
+    "code": "FDCX2604002",
+    "color": "SP",
+    "part": "측판L",
+    "price": 2129
+   },
+   {
+    "code": "FDCX2604002",
+    "color": "SP",
+    "part": "측판R",
+    "price": 2286
    },
    {
     "code": "FDP0302A",
@@ -1269,6 +1305,12 @@
     "price": 4762
    },
    {
+    "code": "IHV00CP01A",
+    "color": "WW",
+    "part": "측판L",
+    "price": 2399
+   },
+   {
     "code": "IHV12CP02A",
     "color": "WW",
     "part": "모션용",
@@ -1371,6 +1413,12 @@
     "price": 12587
    },
    {
+    "code": "MCICAC260433",
+    "color": "UA",
+    "part": "윗판",
+    "price": 10063
+   },
+   {
     "code": "MCICAC260435",
     "color": "UA",
     "part": "이동선반A",
@@ -1449,6 +1497,18 @@
     "price": 11881
    },
    {
+    "code": "MCIFAC260099",
+    "color": "SP",
+    "part": "밑판",
+    "price": 12508
+   },
+   {
+    "code": "MCIFAC260099",
+    "color": "SP",
+    "part": "윗판",
+    "price": 11824
+   },
+   {
     "code": "MCIFAD260030",
     "color": "SP",
     "part": "행잉상판",
@@ -1471,6 +1531,12 @@
     "color": "LT",
     "part": "우도어",
     "price": 7498
+   },
+   {
+    "code": "MCIWAB260073",
+    "color": "WW",
+    "part": "도어",
+    "price": 8958
    },
    {
     "code": "MCIWAB260074",
@@ -1501,6 +1567,18 @@
     "color": "WW",
     "part": "이동선반(소)",
     "price": 1681
+   },
+   {
+    "code": "MCIWAC260179",
+    "color": "WW",
+    "part": "고정선반(대)",
+    "price": 2114
+   },
+   {
+    "code": "MCIWAC260179",
+    "color": "WW",
+    "part": "고정선반(소)",
+    "price": 2098
    },
    {
     "code": "MCIWAC260180",
@@ -1573,6 +1651,12 @@
     "color": "UA",
     "part": "윗판",
     "price": 1958
+   },
+   {
+    "code": "MCIZDE260117",
+    "color": "UA",
+    "part": "도어(R)",
+    "price": 2583
    },
    {
     "code": "MCIZDE260117",
@@ -1843,6 +1927,12 @@
     "color": "UM",
     "part": "좌측판",
     "price": 11108
+   },
+   {
+    "code": "ZPQX2604001",
+    "color": "SP",
+    "part": "측판L",
+    "price": 3641
    }
   ]
  },
@@ -10629,7 +10719,7 @@
   {
    "date": "2026-11-26",
    "code": "MCICAC260433",
-   "part": "(부품 미기재)",
+   "part": "윗판",
    "color": "UA",
    "packDate": "2026-11-27",
    "qty": 12,
@@ -10769,6 +10859,421 @@
    "seq": 14020,
    "createdAt": "2026-11-27T09:00:00Z",
    "id": "s1127-p02r10"
+  },
+  {
+   "date": "2026-11-26",
+   "code": "DSAD0214",
+   "part": "상판",
+   "color": "OS",
+   "packDate": "2026-11-27",
+   "qty": 20,
+   "defects": 1,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 1,
+   "note": "스캔(1127) 1쪽 1번 · 검사일 26.11.26으로 적힘",
+   "seq": 15001,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p01r01"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "IHV00CP01A",
+   "part": "측판L",
+   "color": "WW",
+   "packDate": "2026-11-30",
+   "qty": 50,
+   "defects": 4,
+   "reuse": 4,
+   "top": 0,
+   "bottom": 4,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 1쪽 2번",
+   "seq": 15002,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "codeFixedFrom": "IHV00CP1A",
+   "id": "s1130-p01r02"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "MCIWAC260179",
+   "part": "고정선반(대)",
+   "color": "WW",
+   "packDate": "2026-11-27",
+   "qty": 48,
+   "defects": 4,
+   "reuse": 4,
+   "top": 0,
+   "bottom": 4,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 1쪽 3번",
+   "seq": 15003,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p01r03"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "MCIWAC260179",
+   "part": "고정선반(소)",
+   "color": "WW",
+   "packDate": "2026-11-27",
+   "qty": 24,
+   "defects": 2,
+   "reuse": 2,
+   "top": 0,
+   "bottom": 2,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 1쪽 4번",
+   "seq": 15004,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p01r04"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "DSPBAY0302A",
+   "part": "측판L",
+   "color": "FK",
+   "packDate": "2026-11-27",
+   "qty": 36,
+   "defects": 2,
+   "reuse": 2,
+   "top": 0,
+   "bottom": 2,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 1쪽 5번",
+   "seq": 15005,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p01r05"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "DSPBAY0302A",
+   "part": "측판R",
+   "color": "FK",
+   "packDate": "2026-11-27",
+   "qty": 36,
+   "defects": 0,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 1쪽 6번",
+   "seq": 15006,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p01r06"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "DSPBAY0302A",
+   "part": "뒷판",
+   "color": "FK",
+   "packDate": "2026-11-27",
+   "qty": 36,
+   "defects": 0,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 1쪽 7번",
+   "seq": 15007,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p01r07"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "DSPBAY0302A",
+   "part": "윗판",
+   "color": "FK",
+   "packDate": "2026-11-27",
+   "qty": 36,
+   "defects": 0,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 1쪽 8번",
+   "seq": 15008,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p01r08"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "FDCX2604002",
+   "part": "측판L",
+   "color": "SP",
+   "packDate": "2026-11-30",
+   "qty": 28,
+   "defects": 4,
+   "reuse": 4,
+   "top": 0,
+   "bottom": 4,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 1쪽 9번 · 코드 FDCY2604002로 적힘",
+   "seq": 15009,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p01r09"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "FDCX2604002",
+   "part": "측판R",
+   "color": "SP",
+   "packDate": "2026-11-30",
+   "qty": 28,
+   "defects": 3,
+   "reuse": 3,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 1쪽 10번 · 코드 FDCY2604002로 적힘",
+   "seq": 15010,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p01r10"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "COICAC261415",
+   "part": "위판",
+   "color": "BK",
+   "packDate": "2026-11-27",
+   "qty": 69,
+   "defects": 1,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 1,
+   "note": "스캔(1127) 2쪽 1번",
+   "seq": 15011,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p02r01"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "COICAB260635",
+   "part": "도어R",
+   "color": "BK",
+   "packDate": "2026-11-27",
+   "qty": 69,
+   "defects": 0,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 2쪽 2번",
+   "seq": 15012,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p02r02"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "COICAB260635",
+   "part": "도어L",
+   "color": "BK",
+   "packDate": "2026-11-27",
+   "qty": 69,
+   "defects": 1,
+   "reuse": 1,
+   "top": 0,
+   "bottom": 1,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 2쪽 3번",
+   "seq": 15013,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p02r03"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "CGR0060S",
+   "part": "상부선반",
+   "color": "OHN",
+   "packDate": "2026-11-30",
+   "qty": 20,
+   "defects": 0,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 2쪽 4번",
+   "seq": 15014,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p02r04"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "MCIZDE260117",
+   "part": "도어(R)",
+   "color": "UA",
+   "packDate": "2026-11-30",
+   "qty": 26,
+   "defects": 3,
+   "reuse": 2,
+   "top": 0,
+   "bottom": 2,
+   "both": 0,
+   "other": 1,
+   "note": "스캔(1127) 2쪽 5번",
+   "seq": 15015,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p02r05"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "ZPQX2604001",
+   "part": "측판L",
+   "color": "SP",
+   "packDate": "2026-11-30",
+   "qty": 18,
+   "defects": 3,
+   "reuse": 3,
+   "top": 0,
+   "bottom": 3,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 2쪽 6번",
+   "seq": 15016,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p02r06"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "ZPQX2604001",
+   "part": "측판R",
+   "color": "SP",
+   "packDate": "2026-11-30",
+   "qty": 18,
+   "defects": 0,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 2쪽 7번",
+   "seq": 15017,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p02r07"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "DSAD0614P",
+   "part": "상판",
+   "color": "WW",
+   "packDate": "2026-11-27",
+   "qty": 20,
+   "defects": 7,
+   "reuse": 6,
+   "top": 0,
+   "bottom": 6,
+   "both": 0,
+   "other": 1,
+   "note": "스캔(1127) 2쪽 8번",
+   "seq": 15018,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p02r08"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "MCIFAC260099",
+   "part": "윗판",
+   "color": "SP",
+   "packDate": "2026-11-27",
+   "qty": 12,
+   "defects": 3,
+   "reuse": 3,
+   "top": 0,
+   "bottom": 3,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 2쪽 9번",
+   "seq": 15019,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p02r09"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "MCIFAC260099",
+   "part": "밑판",
+   "color": "SP",
+   "packDate": "2026-11-27",
+   "qty": 12,
+   "defects": 2,
+   "reuse": 2,
+   "top": 0,
+   "bottom": 2,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 2쪽 10번",
+   "seq": 15020,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p02r10"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "MCIWAB260073",
+   "part": "도어",
+   "color": "WW",
+   "packDate": "2026-11-27",
+   "qty": 36,
+   "defects": 5,
+   "reuse": 5,
+   "top": 0,
+   "bottom": 5,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 3쪽 1번",
+   "seq": 15021,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p03r01"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "DBS1062L",
+   "part": "키도어L",
+   "color": "WW",
+   "packDate": "2026-12-02",
+   "qty": 10,
+   "defects": 2,
+   "reuse": 1,
+   "top": 0,
+   "bottom": 1,
+   "both": 0,
+   "other": 1,
+   "note": "스캔(1127) 3쪽 2번",
+   "seq": 15022,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p03r02"
+  },
+  {
+   "date": "2026-11-27",
+   "code": "DBS1062L",
+   "part": "도어R",
+   "color": "WW",
+   "packDate": "",
+   "qty": 10,
+   "defects": 0,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1127) 3쪽 3번 · 포장일 없음",
+   "seq": 15023,
+   "createdAt": "2026-11-30T09:00:00Z",
+   "id": "s1130-p03r03"
   }
  ]
 }
