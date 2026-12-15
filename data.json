@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:00:00Z",
+ "updated": "2026-12-15T11:00:00Z",
  "prices": {
   "items": [
    {
@@ -361,6 +361,18 @@
     "color": "WW",
     "part": "측판L,R",
     "price": 12039
+   },
+   {
+    "code": "DAXZ509015",
+    "color": "WW",
+    "part": "상부장밑판",
+    "price": 9668
+   },
+   {
+    "code": "DAXZ509015",
+    "color": "WW",
+    "part": "상부장윗판",
+    "price": 9669
    },
    {
     "code": "DBS1062L",
@@ -855,6 +867,12 @@
     "price": 13476
    },
    {
+    "code": "DSDD1014",
+    "color": "WW",
+    "part": "상판",
+    "price": 23926
+   },
+   {
     "code": "DSDD1014A",
     "color": "GG",
     "part": "상판",
@@ -1003,6 +1021,12 @@
     "color": "UA",
     "part": "상판",
     "price": 23859
+   },
+   {
+    "code": "FAD0018NO",
+    "color": "WW",
+    "part": "상판",
+    "price": 15804
    },
    {
     "code": "FAP0302AHD",
@@ -1533,6 +1557,12 @@
     "price": 6460
    },
    {
+    "code": "IHB14CP03B",
+    "color": "WW",
+    "part": "상부뒤판",
+    "price": 10642
+   },
+   {
     "code": "IHS12CP04A",
     "color": "WW",
     "part": "밑판",
@@ -1999,6 +2029,12 @@
     "color": "NWW",
     "part": "헤드보드",
     "price": 24416
+   },
+   {
+    "code": "SPXY405001",
+    "color": "MM",
+    "part": "좌측판",
+    "price": 3131
    },
    {
     "code": "UCR3014",
@@ -15260,6 +15296,204 @@
    "seq": 24016,
    "createdAt": "2026-12-14T09:00:00Z",
    "id": "s1214-p02r06"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "SPXY405001",
+   "part": "좌측판",
+   "color": "MM",
+   "packDate": "2026-12-14",
+   "qty": 50,
+   "defects": 3,
+   "reuse": 2,
+   "top": 0,
+   "bottom": 2,
+   "both": 0,
+   "other": 1,
+   "note": "스캔(1214) 1쪽 1번",
+   "seq": 25001,
+   "createdAt": "2026-12-15T09:00:00Z",
+   "id": "s1215-p01r01"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "SPXY405001",
+   "part": "우측판",
+   "color": "MM",
+   "packDate": "2026-12-14",
+   "qty": 50,
+   "defects": 0,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1214) 1쪽 2번",
+   "seq": 25002,
+   "createdAt": "2026-12-15T09:00:00Z",
+   "id": "s1215-p01r02"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "IHB12CP03B",
+   "part": "상부뒤판",
+   "color": "WW",
+   "packDate": "2026-12-14",
+   "qty": 50,
+   "defects": 1,
+   "reuse": 1,
+   "top": 0,
+   "bottom": 1,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1214) 1쪽 3번",
+   "seq": 25003,
+   "createdAt": "2026-12-15T09:00:00Z",
+   "id": "s1215-p01r03"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "IHB14CP03B",
+   "part": "상부뒤판",
+   "color": "WW",
+   "packDate": "2026-12-14",
+   "qty": 50,
+   "defects": 5,
+   "reuse": 5,
+   "top": 0,
+   "bottom": 5,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1214) 1쪽 4번",
+   "seq": 25004,
+   "createdAt": "2026-12-15T09:00:00Z",
+   "id": "s1215-p01r04"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "FAD0018NO",
+   "part": "상판",
+   "color": "WW",
+   "packDate": "2026-12-14",
+   "qty": 24,
+   "defects": 1,
+   "reuse": 1,
+   "top": 0,
+   "bottom": 1,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1214) 1쪽 5번",
+   "seq": 25005,
+   "createdAt": "2026-12-15T09:00:00Z",
+   "id": "s1215-p01r05"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "FAD0018NO",
+   "part": "상판",
+   "color": "WW",
+   "packDate": "2026-12-14",
+   "qty": 26,
+   "defects": 2,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 2,
+   "note": "스캔(1214) 1쪽 6번",
+   "seq": 25006,
+   "createdAt": "2026-12-15T09:00:00Z",
+   "id": "s1215-p01r06"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "DSAD0214",
+   "part": "상판",
+   "color": "WW",
+   "packDate": "2026-12-14",
+   "qty": 30,
+   "defects": 2,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 2,
+   "note": "스캔(1214) 1쪽 7번",
+   "seq": 25007,
+   "createdAt": "2026-12-15T09:00:00Z",
+   "id": "s1215-p01r07"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "DSAD0214",
+   "part": "상판",
+   "color": "WW",
+   "packDate": "2026-12-14",
+   "qty": 20,
+   "defects": 1,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 1,
+   "note": "스캔(1214) 1쪽 8번",
+   "seq": 25008,
+   "createdAt": "2026-12-15T09:00:00Z",
+   "id": "s1215-p01r08"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "DSDD1014",
+   "part": "상판",
+   "color": "WW",
+   "packDate": "2026-12-14",
+   "qty": 20,
+   "defects": 1,
+   "reuse": 0,
+   "top": 0,
+   "bottom": 0,
+   "both": 0,
+   "other": 1,
+   "note": "스캔(1214) 1쪽 9번",
+   "seq": 25009,
+   "createdAt": "2026-12-15T09:00:00Z",
+   "id": "s1215-p01r09"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "DAXZ509015",
+   "part": "상부장윗판",
+   "color": "WW",
+   "packDate": "2026-12-16",
+   "qty": 50,
+   "defects": 3,
+   "reuse": 3,
+   "top": 0,
+   "bottom": 3,
+   "both": 0,
+   "other": 0,
+   "note": "스캔(1214) 1쪽 10번 · 검사수량 24+26 · 색상 없음(WW로 넣음)",
+   "seq": 25010,
+   "createdAt": "2026-12-15T09:00:00Z",
+   "id": "s1215-p01r10"
+  },
+  {
+   "date": "2026-12-14",
+   "code": "DAXZ509015",
+   "part": "상부장밑판",
+   "color": "WW",
+   "packDate": "2026-12-16",
+   "qty": 50,
+   "defects": 4,
+   "reuse": 3,
+   "top": 0,
+   "bottom": 3,
+   "both": 0,
+   "other": 1,
+   "note": "스캔(1214) 2쪽 1번 · 검사수량 24+26",
+   "seq": 25011,
+   "createdAt": "2026-12-15T09:00:00Z",
+   "id": "s1215-p02r01"
   }
  ]
 }
